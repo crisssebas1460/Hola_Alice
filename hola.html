@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLA ALICE(no se si se escribe asi:( )</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #fffde7, #f9f7d9);
+            color: #5a4a1f;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #d4a017;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .header-flower {
+            font-size: 2rem;
+            margin: 0 10px;
+            color: #ffd700;
+            display: inline-block;
+            animation: rotate 10s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 15px;
+            background: rgba(255, 235, 59, 0.2);
+            border-radius: 10px;
+        }
+        
+        .flower-field {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .flower {
+            width: 100%;
+            max-width: 300px;
+            height: 280px;
+            position: relative;
+            perspective: 1000px;
+        }
+        
+        .flower-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+        
+        .flower:hover .flower-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .flower-front, .flower-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .flower-front {
+            background: linear-gradient(to bottom, #fff9c4, #ffeb3b);
+        }
+        
+        .flower-back {
+            background: linear-gradient(to bottom, #ffeb3b, #fbc02d);
+            transform: rotateY(180deg);
+            color: #5a4a1f;
+            text-align: center;
+        }
+        
+        .flower-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+            color: #ffd600;
+        }
+        
+        .flower-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .flower-text {
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        .quote-section {
+            background: rgba(255, 235, 59, 0.2);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            border-left: 5px solid #ffd600;
+        }
+        
+        .quote {
+            font-style: italic;
+            font-size: 1.3rem;
+            color: #d4a017;
+            margin-bottom: 15px;
+        }
+        
+        .author {
+            font-weight: bold;
+            color: #a0851c;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            background: rgba(255, 235, 59, 0.1);
+            border-top: 1px solid #ffeb3b;
+            color: #a0851c;
+            border-radius: 10px;
+        }
+        
+        .sharing-options {
+            margin-top: 30px;
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 235, 59, 0.1);
+            border-radius: 10px;
+        }
+        
+        .sharing-options h2 {
+            margin-bottom: 15px;
+            color: #d4a017;
+        }
+        
+        .share-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px;
+            background: #ffeb3b;
+            color: #5a4a1f;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .share-btn:hover {
+            background: #fbc02d;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .flower {
+                width: 100%;
+                height: 250px;
+            }
+            
+            .flower-icon {
+                font-size: 50px;
+            }
+            
+            .quote {
+                font-size: 1.1rem;
+            }
+            
+            .intro {
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>
+                <span class="header-flower">🌼</span>
+                ES MI FORMA DE PRESENTARME JEJEJE
+                <span class="header-flower">🌻</span>
+            </h1>
+        </header>
+        
+        <div class="intro">
+            <p>Las flores amarillas simbolizan alegría, amistad y optimismo.
+            Su color vibrante ilumina cualquier espacio y transmite energía positiva. 
+            Con esto quiero que tratar de ser esa flor amarilla que ilumine tu dia y que trate de transmitirte siempre 
+            buenas vibras
+            </p>
+        </div>
+        
+        <div class="flower-field">
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌼</div>
+                        <h3 class="flower-title">Margarita</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Margarita</h3>
+                        <p class="flower-text">
+                            Mi nombre completo es Criss Sebastian
+                            mi apellido ya te lo dire mas adelante, bueno si es que te interesa
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌻</div>
+                        <h3 class="flower-title">Girasol</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Girasol</h3>
+                        <p class="flower-text">
+                            Me gusta jugar ajedrez, mobile legends y bueno Roblox donde te conoci
+                            soy un amante de la musica, de cualquier tipo no tengo preferencias siempre y cuando pueda disfrutar,
+                            ann y tambien me gusta el anime, mis animes favoritos son GOLDEN BOY y ONE PIECE
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">💐</div>
+                        <h3 class="flower-title">Tulipán</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Tulipán Amarillo</h3>
+                        <p class="flower-text">
+                            Tambien soy de leer libros, mas por el genero de la Novela
+                            pero hay un libro que es mi favorito, que no es de ese genero jejej se llama "EL libro sin fin",
+                            o algo asi ya nunca lo volvi a leer solo se que me marco, y no es por que no quiera leerlo
+                            sino que ya no lo encuentro, lo lei en la biblioteca de mi colegio y ya nunca mas lo encontre
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quote-section">
+            <p class="quote">"Ojalá el tiempo nos regale instantes,
+para aprendernos despacio,
+para que me muestres tu mundo
+y yo te muestre el mío."</p>
+            <p class="author">Tambien se un poco de poesia</p>
+        </div>
+        
+        <div class="flower-field">
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌹</div>
+                        <h3 class="flower-title">Rosa Amarilla</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Rosa Amarilla</h3>
+                        <p class="flower-text">suelo ser un chico que se pierde en su imaginacion, lo cual hace que pierda la nocion del tiempo
+                            pido perdon por eso
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌸</div>
+                        <h3 class="flower-title">Primavera</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Primavera</h3>
+                        <p class="flower-text">En fin solo quiero conocerte mejor, conocernos claro si me lo permites
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🎍</div>
+                        <h3 class="flower-title">Crasa Amarilla</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Crasa Amarilla</h3>
+                        <p class="flower-text">
+                            ann y me olvidaba, 
+                            Quiero conocerte como se conoce un poema:
+                            verso a verso,
+                            silencio a silencio,
+                            hasta que tu nombre
+                            sea mi manera favorita de decir futuro.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sharing-options">
+            <h2>Comparte esta página</h2>
+            <p>Para que otros puedan ver estas flores amarillas en sus dispositivos:</p>
+            <div>
+                <a href="#" class="share-btn" onclick="sharePage()">Compartir por enlace</a>
+                <a href="data:text/html;charset=utf-8,<html><head><title>Flores Amarillas</title></head><body>Por favor, guarda esta página como archivo HTML y ábrela en tu navegador.</body></html>" download="flores-amarillas.html" class="share-btn">Descargar HTML</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Este era mi proyecto, me tome el atrevimiento de didicartelo</p>
+    </footer>
+
+    <script>
+        function sharePage() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Campo de Flores Amarillas',
+                    text: 'Mira esta hermosa página con flores amarillas',
+                    url: window.location.href
+                })
+                .then(() => console.log('Contenido compartido con éxito'))
+                .catch((error) => console.log('Error al compartir:', error));
+            } else {
+                alert('Copia la URL de esta página y compártela manualmente: ' + window.location.href);
+            }
+        }
+        
+        // Para dispositivos móviles, mostrar mensaje de instalación
+        if (/Mobi|Android/i.test(navigator.userAgent)) {
+            document.addEventListener('DOMContentLoaded', function() {
+                alert("Para ver esta página offline, guarda la página en tu dispositivo usando la opción 'Descargar HTML'");
+            });
+        }
+    </script>
+</body>
+</html>
